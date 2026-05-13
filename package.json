@@ -1,0 +1,50 @@
+{
+  "name": "agent-session-clean",
+  "version": "0.1.0",
+  "description": "Interactive TUI to safely prune AI coding agent session caches (Claude Code today, more agents coming).",
+  "type": "module",
+  "bin": {
+    "agent-session-clean": "./dist/cli.js"
+  },
+  "scripts": {
+    "start": "bun src/index.tsx",
+    "build": "bun build src/index.tsx --target=node --outfile=dist/cli.js --banner='#!/usr/bin/env node' --define:process.env.NODE_ENV='\"production\"' --minify",
+    "postbuild": "chmod +x dist/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codex",
+    "ai-agent",
+    "cli",
+    "tui",
+    "cleanup",
+    "cache",
+    "ink"
+  ],
+  "author": "Thomas Eyaa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thomaseyaa/agent-session-clean.git"
+  },
+  "homepage": "https://github.com/thomaseyaa/agent-session-clean#readme",
+  "bugs": {
+    "url": "https://github.com/thomaseyaa/agent-session-clean/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "ink": "^7.0.3",
+    "react": "^19.2.6",
+    "react-devtools-core": "^7.0.1"
+  }
+}
