@@ -1,6 +1,7 @@
+import { claudeProvider } from "./claude.js";
 import type { Provider } from "./types.js";
 
-export const providers: Provider[] = [];
+export const providers: Provider[] = [claudeProvider];
 
 export function getProvider(id: string): Provider | undefined {
   return providers.find((p) => p.id === id);
